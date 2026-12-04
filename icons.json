@@ -1,5 +1,5 @@
 {
-  "lucideVersion": "1.83.0",
+  "lucideVersion": "1.87.0",
   "icons": [
     {
       "name": "ad",
@@ -4662,28 +4662,6 @@
       }
     },
     {
-      "name": "bike",
-      "label": "Bike",
-      "tags": [
-        "bicycle",
-        "transport",
-        "trip"
-      ],
-      "categories": [
-        "transportation"
-      ],
-      "aliases": [],
-      "useCases": [],
-      "variants": [
-        "filled",
-        "duotone"
-      ],
-      "components": {
-        "filled": "BikeFilled",
-        "duotone": "BikeDuotone"
-      }
-    },
-    {
       "name": "binoculars",
       "label": "Binoculars",
       "tags": [
@@ -8605,7 +8583,11 @@
         "animals"
       ],
       "aliases": [],
-      "useCases": [],
+      "useCases": [
+        "Indicating that a software bug has been fixed or resolved",
+        "Disabling bug reporting or automated error tracking",
+        "Representing pest control or insect prevention"
+      ],
       "variants": [
         "filled"
       ],
@@ -8648,7 +8630,11 @@
         "animals"
       ],
       "aliases": [],
-      "useCases": [],
+      "useCases": [
+        "Starting or resuming a debugging session",
+        "Running code to reproduce a reported bug",
+        "Launching automated tests to investigate an issue"
+      ],
       "variants": [
         "filled",
         "duotone"
@@ -29827,7 +29813,9 @@
       "categories": [
         "sports"
       ],
-      "aliases": [],
+      "aliases": [
+        "ice-hockey"
+      ],
       "useCases": [
         "Representing hockey equipment in sports interfaces",
         "Marking hockey-related games or gameplay modes",
@@ -38666,70 +38654,6 @@
       }
     },
     {
-      "name": "navigation-2",
-      "label": "Navigation 2",
-      "tags": [
-        "location",
-        "travel"
-      ],
-      "categories": [
-        "navigation"
-      ],
-      "aliases": [],
-      "useCases": [],
-      "variants": [
-        "filled",
-        "duotone"
-      ],
-      "components": {
-        "filled": "Navigation2Filled",
-        "duotone": "Navigation2Duotone"
-      }
-    },
-    {
-      "name": "navigation-2-off",
-      "label": "Navigation 2 Off",
-      "tags": [
-        "location",
-        "travel",
-        "off",
-        "disable",
-        "hide",
-        "restricted",
-        "turn off",
-        "block",
-        "/",
-        "cancel",
-        "cancelled",
-        "disabled",
-        "inactive",
-        "unavailable",
-        "deactivated",
-        "slash",
-        "blocked",
-        "ban",
-        "prohibited",
-        "forbidden",
-        "disallowed",
-        "hidden",
-        "invisible",
-        "strikethrough",
-        "crossed out",
-        "diagonal line"
-      ],
-      "categories": [
-        "navigation"
-      ],
-      "aliases": [],
-      "useCases": [],
-      "variants": [
-        "filled"
-      ],
-      "components": {
-        "filled": "Navigation2OffFilled"
-      }
-    },
-    {
       "name": "navigation-off",
       "label": "Navigation Off",
       "tags": [
@@ -38770,6 +38694,74 @@
       ],
       "components": {
         "filled": "NavigationOffFilled"
+      }
+    },
+    {
+      "name": "navigation-vertical",
+      "label": "Navigation Vertical",
+      "tags": [
+        "location",
+        "travel"
+      ],
+      "categories": [
+        "navigation"
+      ],
+      "aliases": [
+        "navigation-2"
+      ],
+      "useCases": [],
+      "variants": [
+        "filled",
+        "duotone"
+      ],
+      "components": {
+        "filled": "NavigationVerticalFilled",
+        "duotone": "NavigationVerticalDuotone"
+      }
+    },
+    {
+      "name": "navigation-vertical-off",
+      "label": "Navigation Vertical Off",
+      "tags": [
+        "location",
+        "travel",
+        "off",
+        "disable",
+        "hide",
+        "restricted",
+        "turn off",
+        "block",
+        "/",
+        "cancel",
+        "cancelled",
+        "disabled",
+        "inactive",
+        "unavailable",
+        "deactivated",
+        "slash",
+        "blocked",
+        "ban",
+        "prohibited",
+        "forbidden",
+        "disallowed",
+        "hidden",
+        "invisible",
+        "strikethrough",
+        "crossed out",
+        "diagonal line"
+      ],
+      "categories": [
+        "navigation"
+      ],
+      "aliases": [
+        "navigation-2-off"
+      ],
+      "useCases": [],
+      "variants": [
+        "filled"
+      ],
+      "components": {
+        "filled": "NavigationVerticalOffFilled"
       }
     },
     {
@@ -42045,6 +42037,61 @@
       }
     },
     {
+      "name": "person-cycling",
+      "label": "Person Cycling",
+      "tags": [
+        "people",
+        "human",
+        "body",
+        "stick figure",
+        "bicycle",
+        "bike",
+        "cyclist",
+        "ride",
+        "pedal",
+        "race",
+        "road race",
+        "track",
+        "velodrome",
+        "bmx",
+        "mountain bike",
+        "time trial",
+        "triathlon",
+        "olympics",
+        "athlete",
+        "commute",
+        "transport",
+        "trip",
+        "exercise",
+        "fitness",
+        "bicycling",
+        "bicyclist",
+        "biking",
+        "rider"
+      ],
+      "categories": [
+        "transportation",
+        "people",
+        "sports"
+      ],
+      "aliases": [
+        "bike"
+      ],
+      "useCases": [
+        "Selecting bicycle routes in navigation apps",
+        "Tracking cycling workouts in fitness dashboards",
+        "Marking cycle lanes and trails on maps"
+      ],
+      "variants": [
+        "filled",
+        "duotone"
+      ],
+      "components": {
+        "filled": "PersonCyclingFilled",
+        "duotone": "PersonCyclingDuotone"
+      }
+    },
+    {
       "name": "phone",
       "label": "Phone",
       "tags": [
@@ -45212,25 +45259,33 @@
       "label": "Rugby Ball",
       "tags": [
         "rugby",
-        "football",
-        "ball",
+        "american football",
         "goal",
         "sport",
-        "american football",
+        "american",
+        "gridiron",
+        "pigskin",
+        "quarterback",
         "touchdown",
         "kick",
-        "pitch",
         "team",
         "score",
+        "super bowl",
+        "nfl",
+        "pitch",
         "bounce"
       ],
       "categories": [
-        "sports"
+        "sports",
+        "gaming"
       ],
       "aliases": [],
       "useCases": [
         "Representing rugby matches and tournaments",
-        "Categorizing rugby-related content in sports apps"
+        "Categorizing rugby-related content in sports apps",
+        "Representing American football games and leagues",
+        "Categorizing American football equipment in sports stores",
+        "Selecting American football gameplay modes in games"
       ],
       "variants": [
         "filled",
@@ -51443,13 +51498,19 @@
         "flip",
         "mirror",
         "alignment",
-        "centerline"
+        "centerline",
+        "split",
+        "divide"
       ],
       "categories": [
         "design",
-        "photography"
+        "photography",
+        "layout"
       ],
-      "aliases": [],
+      "aliases": [
+        "split-square-vertical",
+        "square-split-vertical"
+      ],
       "useCases": [],
       "variants": [
         "filled"
@@ -51466,13 +51527,19 @@
         "flip",
         "mirror",
         "alignment",
-        "centerline"
+        "centerline",
+        "split",
+        "divide"
       ],
       "categories": [
         "design",
-        "photography"
+        "photography",
+        "layout"
       ],
-      "aliases": [],
+      "aliases": [
+        "split-square-horizontal",
+        "square-split-horizontal"
+      ],
       "useCases": [],
       "variants": [
         "filled"
@@ -54542,48 +54609,6 @@
       "components": {
         "filled": "SquareSparklesFilled",
         "duotone": "SquareSparklesDuotone"
-      }
-    },
-    {
-      "name": "square-split-horizontal",
-      "label": "Square Split Horizontal",
-      "tags": [
-        "split",
-        "divide"
-      ],
-      "categories": [
-        "layout"
-      ],
-      "aliases": [
-        "split-square-horizontal"
-      ],
-      "useCases": [],
-      "variants": [
-        "filled"
-      ],
-      "components": {
-        "filled": "SquareSplitHorizontalFilled"
-      }
-    },
-    {
-      "name": "square-split-vertical",
-      "label": "Square Split Vertical",
-      "tags": [
-        "split",
-        "divide"
-      ],
-      "categories": [
-        "layout"
-      ],
-      "aliases": [
-        "split-square-vertical"
-      ],
-      "useCases": [],
-      "variants": [
-        "filled"
-      ],
-      "components": {
-        "filled": "SquareSplitVerticalFilled"
       }
     },
     {
