@@ -1413,6 +1413,79 @@
       }
     },
     {
+      "name": "app-window-mac-x",
+      "label": "App Window Mac X",
+      "tags": [
+        "application",
+        "app",
+        "window",
+        "gui",
+        "interface",
+        "modal",
+        "popup",
+        "menu bar",
+        "pane",
+        "executable",
+        "instance",
+        "integration",
+        "software",
+        "preferences",
+        "macos",
+        "osx",
+        "desktop",
+        "title bar",
+        "traffic lights",
+        "close button",
+        "minimize",
+        "maximize",
+        "native app",
+        "x",
+        "remove",
+        "delete",
+        "cancel",
+        "clear",
+        "close",
+        "discard",
+        "dismiss",
+        "erase",
+        "abort",
+        "reject",
+        "canceled",
+        "cancelled",
+        "cancellation",
+        "cross",
+        "times",
+        "ex",
+        "×",
+        "deny",
+        "decline",
+        "refuse",
+        "disabled",
+        "failed",
+        "unavailable",
+        "error",
+        "uninstall",
+        "crash",
+        "quit"
+      ],
+      "categories": [
+        "layout",
+        "development"
+      ],
+      "aliases": [],
+      "useCases": [
+        "Closing a window of a native macOS application",
+        "Indicating a macOS app that failed to launch or quit unexpectedly",
+        "Removing a macOS app from a dock or launcher"
+      ],
+      "variants": [
+        "filled"
+      ],
+      "components": {
+        "filled": "AppWindowMacXFilled"
+      }
+    },
+    {
       "name": "app-window-minus",
       "label": "App Window Minus",
       "tags": [
@@ -1515,6 +1588,72 @@
       ],
       "components": {
         "filled": "AppWindowPlusFilled"
+      }
+    },
+    {
+      "name": "app-window-x",
+      "label": "App Window X",
+      "tags": [
+        "application",
+        "app",
+        "window",
+        "gui",
+        "interface",
+        "modal",
+        "popup",
+        "menu bar",
+        "pane",
+        "executable",
+        "instance",
+        "integration",
+        "software",
+        "x",
+        "remove",
+        "delete",
+        "cancel",
+        "clear",
+        "close",
+        "discard",
+        "dismiss",
+        "erase",
+        "abort",
+        "reject",
+        "canceled",
+        "cancelled",
+        "cancellation",
+        "cross",
+        "times",
+        "ex",
+        "×",
+        "deny",
+        "decline",
+        "refuse",
+        "disabled",
+        "failed",
+        "unavailable",
+        "error",
+        "uninstall",
+        "crash",
+        "terminate"
+      ],
+      "categories": [
+        "layout",
+        "design",
+        "development",
+        "files"
+      ],
+      "aliases": [],
+      "useCases": [
+        "Closing a window or instance of a desktop application",
+        "Indicating an application that failed to launch or crashed",
+        "Marking an app or integration as unavailable in a workspace",
+        "Uninstalling software from an app store or package manager"
+      ],
+      "variants": [
+        "filled"
+      ],
+      "components": {
+        "filled": "AppWindowXFilled"
       }
     },
     {
@@ -3624,6 +3763,72 @@
       }
     },
     {
+      "name": "baseball",
+      "label": "Baseball",
+      "tags": [
+        "home run",
+        "pitcher",
+        "bat",
+        "innings",
+        "rounders",
+        "softball",
+        "diamond",
+        "catcher"
+      ],
+      "categories": [
+        "sports",
+        "gaming"
+      ],
+      "aliases": [],
+      "useCases": [
+        "Representing baseball games and tournaments in sports apps",
+        "Categorizing baseball equipment in sports stores",
+        "Marking baseball gameplay modes in games"
+      ],
+      "variants": [
+        "filled",
+        "duotone"
+      ],
+      "components": {
+        "filled": "BaseballFilled",
+        "duotone": "BaseballDuotone"
+      }
+    },
+    {
+      "name": "basketball",
+      "label": "Basketball",
+      "tags": [
+        "bounce",
+        "hoop",
+        "netball",
+        "court",
+        "dribble",
+        "slam dunk",
+        "alley-oop",
+        "team",
+        "score",
+        "nba"
+      ],
+      "categories": [
+        "sports",
+        "gaming"
+      ],
+      "aliases": [],
+      "useCases": [
+        "Representing basketball games and leagues in sports apps",
+        "Marking basketball courts on recreation maps",
+        "Selecting basketball gameplay modes in games"
+      ],
+      "variants": [
+        "filled",
+        "duotone"
+      ],
+      "components": {
+        "filled": "BasketballFilled",
+        "duotone": "BasketballDuotone"
+      }
+    },
+    {
       "name": "bath",
       "label": "Bath",
       "tags": [
@@ -3841,6 +4046,41 @@
       ],
       "components": {
         "filled": "BatteryPlusFilled"
+      }
+    },
+    {
+      "name": "beach-ball",
+      "label": "Beach Ball",
+      "tags": [
+        "inflatable",
+        "summer",
+        "holiday",
+        "vacation",
+        "seaside",
+        "toys",
+        "kids",
+        "children",
+        "play",
+        "pool"
+      ],
+      "categories": [
+        "travel",
+        "sports",
+        "gaming"
+      ],
+      "aliases": [],
+      "useCases": [
+        "Representing seaside games and recreational activities",
+        "Categorizing inflatable pool toys in stores",
+        "Highlighting summer holiday activities in travel apps"
+      ],
+      "variants": [
+        "filled",
+        "duotone"
+      ],
+      "components": {
+        "filled": "BeachBallFilled",
+        "duotone": "BeachBallDuotone"
       }
     },
     {
@@ -7551,6 +7791,40 @@
       }
     },
     {
+      "name": "bowling",
+      "label": "Bowling",
+      "tags": [
+        "ten-pin",
+        "10 pin",
+        "pins",
+        "ball",
+        "lane",
+        "alley",
+        "strike",
+        "spare",
+        "score",
+        "indoor"
+      ],
+      "categories": [
+        "sports",
+        "gaming"
+      ],
+      "aliases": [],
+      "useCases": [
+        "Marking bowling alleys on maps",
+        "Representing lane reservations in recreation booking apps",
+        "Categorizing bowling leagues and tournament results"
+      ],
+      "variants": [
+        "filled",
+        "duotone"
+      ],
+      "components": {
+        "filled": "BowlingFilled",
+        "duotone": "BowlingDuotone"
+      }
+    },
+    {
       "name": "box",
       "label": "Box",
       "tags": [
@@ -8642,6 +8916,110 @@
       "components": {
         "filled": "BugPlayFilled",
         "duotone": "BugPlayDuotone"
+      }
+    },
+    {
+      "name": "bug-stop",
+      "label": "Bug Stop",
+      "tags": [
+        "issue",
+        "error",
+        "defect",
+        "testing",
+        "troubleshoot",
+        "problem",
+        "report",
+        "debug",
+        "code",
+        "insect",
+        "beetle",
+        "halt",
+        "end",
+        "terminate",
+        "finish",
+        "cancel",
+        "abort",
+        "discontinue",
+        "interrupt",
+        "break",
+        "cease"
+      ],
+      "categories": [
+        "development",
+        "animals"
+      ],
+      "aliases": [],
+      "useCases": [
+        "Stopping an active debugging session",
+        "Terminating code execution while investigating a bug",
+        "Canceling an automated test or live code inspection"
+      ],
+      "variants": [
+        "filled",
+        "duotone"
+      ],
+      "components": {
+        "filled": "BugStopFilled",
+        "duotone": "BugStopDuotone"
+      }
+    },
+    {
+      "name": "bug-x",
+      "label": "Bug X",
+      "tags": [
+        "issue",
+        "error",
+        "defect",
+        "testing",
+        "troubleshoot",
+        "problem",
+        "report",
+        "debug",
+        "code",
+        "insect",
+        "beetle",
+        "x",
+        "remove",
+        "delete",
+        "cancel",
+        "clear",
+        "close",
+        "discard",
+        "dismiss",
+        "erase",
+        "abort",
+        "reject",
+        "canceled",
+        "cancelled",
+        "cancellation",
+        "cross",
+        "times",
+        "ex",
+        "×",
+        "deny",
+        "decline",
+        "refuse",
+        "disabled",
+        "failed",
+        "unavailable",
+        "invalid",
+        "unresolved"
+      ],
+      "categories": [
+        "development",
+        "animals"
+      ],
+      "aliases": [],
+      "useCases": [
+        "Dismissing an invalid or irrelevant bug report",
+        "Removing a reported issue from a bug tracker",
+        "Indicating a failed test case or an unresolved error"
+      ],
+      "variants": [
+        "filled"
+      ],
+      "components": {
+        "filled": "BugXFilled"
       }
     },
     {
@@ -14198,6 +14576,44 @@
       "components": {
         "filled": "CircleLetterZFilled",
         "duotone": "CircleLetterZDuotone"
+      }
+    },
+    {
+      "name": "circle-list",
+      "label": "Circle List",
+      "tags": [
+        "text",
+        "typography",
+        "typesetting",
+        "formatting",
+        "writing",
+        "lines",
+        "paragraph",
+        "options",
+        "bullets",
+        "unordered",
+        "items",
+        "menu",
+        "navigation",
+        "view",
+        "button"
+      ],
+      "categories": [
+        "text",
+        "layout"
+      ],
+      "aliases": [],
+      "useCases": [
+        "Showing itemized details in compact interfaces",
+        "Switching to list views in content browsers"
+      ],
+      "variants": [
+        "filled",
+        "duotone"
+      ],
+      "components": {
+        "filled": "CircleListFilled",
+        "duotone": "CircleListDuotone"
       }
     },
     {
@@ -19889,6 +20305,55 @@
       "components": {
         "filled": "DiscAlbumFilled",
         "duotone": "DiscAlbumDuotone"
+      }
+    },
+    {
+      "name": "display-port",
+      "label": "Display Port",
+      "tags": [
+        "socket",
+        "plug",
+        "slot",
+        "controller",
+        "connector",
+        "interface",
+        "console",
+        "signal",
+        "audio",
+        "video",
+        "visual",
+        "av",
+        "data",
+        "input",
+        "output",
+        "cable",
+        "monitor",
+        "screen",
+        "digital display",
+        "video interface",
+        "display interface",
+        "computer display",
+        "graphics",
+        "high resolution"
+      ],
+      "categories": [
+        "devices",
+        "multimedia",
+        "connectivity"
+      ],
+      "aliases": [],
+      "useCases": [
+        "Marking DisplayPort connections in device diagrams",
+        "Selecting DisplayPort inputs in monitor settings",
+        "Identifying DisplayPort cables in display setup guides"
+      ],
+      "variants": [
+        "filled",
+        "duotone"
+      ],
+      "components": {
+        "filled": "DisplayPortFilled",
+        "duotone": "DisplayPortDuotone"
       }
     },
     {
@@ -25837,6 +26302,71 @@
       }
     },
     {
+      "name": "football",
+      "label": "Football",
+      "tags": [
+        "soccer",
+        "futbol",
+        "kick",
+        "pitch",
+        "goal",
+        "score",
+        "bounce"
+      ],
+      "categories": [
+        "sports",
+        "gaming"
+      ],
+      "aliases": [],
+      "useCases": [
+        "Representing soccer matches and leagues in sports apps",
+        "Marking soccer pitches on recreation maps",
+        "Selecting soccer gameplay modes in games"
+      ],
+      "variants": [
+        "filled",
+        "duotone"
+      ],
+      "components": {
+        "filled": "FootballFilled",
+        "duotone": "FootballDuotone"
+      }
+    },
+    {
+      "name": "football-helmet",
+      "label": "Football Helmet",
+      "tags": [
+        "american",
+        "gridiron",
+        "team",
+        "protective equipment",
+        "protection",
+        "padding",
+        "headgear",
+        "safety",
+        "concussion",
+        "nfl"
+      ],
+      "categories": [
+        "sports",
+        "gaming"
+      ],
+      "aliases": [],
+      "useCases": [
+        "Categorizing American football protective equipment in sports stores",
+        "Representing player gear in football team management apps",
+        "Indicating required head protection for American football"
+      ],
+      "variants": [
+        "filled",
+        "duotone"
+      ],
+      "components": {
+        "filled": "FootballHelmetFilled",
+        "duotone": "FootballHelmetDuotone"
+      }
+    },
+    {
       "name": "footprints",
       "label": "Footprints",
       "tags": [
@@ -27797,6 +28327,43 @@
       }
     },
     {
+      "name": "golf-ball",
+      "label": "Golf Ball",
+      "tags": [
+        "score",
+        "club",
+        "course",
+        "tee",
+        "fairway",
+        "green",
+        "putting",
+        "putt",
+        "golfer",
+        "hole",
+        "tournament",
+        "recreation",
+        "leisure",
+        "outdoor"
+      ],
+      "categories": [
+        "sports"
+      ],
+      "aliases": [],
+      "useCases": [
+        "Representing golf rounds and tournaments in sports apps",
+        "Categorizing golf balls and equipment in sports stores",
+        "Indicating golf course bookings in recreation apps"
+      ],
+      "variants": [
+        "filled",
+        "duotone"
+      ],
+      "components": {
+        "filled": "GolfBallFilled",
+        "duotone": "GolfBallDuotone"
+      }
+    },
+    {
       "name": "gpu",
       "label": "Gpu",
       "tags": [
@@ -28986,6 +29553,48 @@
       "components": {
         "filled": "HandbagFilled",
         "duotone": "HandbagDuotone"
+      }
+    },
+    {
+      "name": "hands-folded",
+      "label": "Hands Folded",
+      "tags": [
+        "prayer",
+        "namaste",
+        "anjali mudra",
+        "blessing",
+        "worship",
+        "spiritual",
+        "religious",
+        "please",
+        "thanks",
+        "thank you",
+        "gratitude",
+        "greeting",
+        "respect",
+        "begging",
+        "faith",
+        "meditation",
+        "mindfulness"
+      ],
+      "categories": [
+        "social",
+        "emoji"
+      ],
+      "aliases": [],
+      "useCases": [
+        "Welcoming users on onboarding screens",
+        "Thanking users after form submissions",
+        "Making a polite request for user action",
+        "Representing meditation or mindfulness practices"
+      ],
+      "variants": [
+        "filled",
+        "duotone"
+      ],
+      "components": {
+        "filled": "HandsFoldedFilled",
+        "duotone": "HandsFoldedDuotone"
       }
     },
     {
@@ -30419,6 +31028,65 @@
       }
     },
     {
+      "name": "house-plus-center",
+      "label": "House Plus Center",
+      "tags": [
+        "home",
+        "living",
+        "building",
+        "residence",
+        "architecture",
+        "homepage",
+        "plus",
+        "add",
+        "new",
+        "create",
+        "+",
+        "increase",
+        "increment",
+        "extra",
+        "insert",
+        "addition",
+        "added",
+        "center",
+        "centre",
+        "middle",
+        "house",
+        "medical",
+        "health",
+        "clinic",
+        "healthcare",
+        "cross",
+        "first aid",
+        "doctor",
+        "home care",
+        "home visit",
+        "telemedicine",
+        "remote care"
+      ],
+      "categories": [
+        "buildings",
+        "home",
+        "navigation",
+        "medical"
+      ],
+      "aliases": [],
+      "useCases": [
+        "Representing home healthcare services",
+        "Identifying a medical clinic or doctor's office in a home",
+        "Booking home visits from healthcare professionals",
+        "Accessing telemedicine or remote care from home"
+      ],
+      "variants": [
+        "filled",
+        "duotone"
+      ],
+      "components": {
+        "filled": "HousePlusCenterFilled",
+        "duotone": "HousePlusCenterDuotone"
+      }
+    },
+    {
       "name": "house-wifi",
       "label": "House Wifi",
       "tags": [
@@ -30537,6 +31205,37 @@
       "components": {
         "filled": "IceCreamConeFilled",
         "duotone": "IceCreamConeDuotone"
+      }
+    },
+    {
+      "name": "ice-skate",
+      "label": "Ice Skate",
+      "tags": [
+        "skates",
+        "ice rink",
+        "figure skating",
+        "speed skating",
+        "boots",
+        "shoes",
+        "footwear",
+        "winter"
+      ],
+      "categories": [
+        "sports"
+      ],
+      "aliases": [],
+      "useCases": [
+        "Representing ice skating sessions in recreation booking apps",
+        "Marking ice rinks on maps",
+        "Categorizing skating footwear in sports stores"
+      ],
+      "variants": [
+        "filled",
+        "duotone"
+      ],
+      "components": {
+        "filled": "IceSkateFilled",
+        "duotone": "IceSkateDuotone"
       }
     },
     {
@@ -44508,6 +45207,51 @@
       }
     },
     {
+      "name": "rectangle-vertical-arrow-down",
+      "label": "Rectangle Vertical Arrow Down",
+      "tags": [
+        "import",
+        "export",
+        "save",
+        "pull",
+        "install",
+        "installation",
+        "rectangle",
+        "aspect ratio",
+        "9:16",
+        "vertical",
+        "shape",
+        "direction",
+        "movement",
+        "downward",
+        "downwards",
+        "south",
+        "descend",
+        "page down",
+        "smartphone",
+        "cellphone",
+        "mobile",
+        "iphone",
+        "app",
+        "file",
+        "application"
+      ],
+      "categories": [
+        "connectivity",
+        "devices"
+      ],
+      "aliases": [],
+      "useCases": [],
+      "variants": [
+        "filled",
+        "duotone"
+      ],
+      "components": {
+        "filled": "RectangleVerticalArrowDownFilled",
+        "duotone": "RectangleVerticalArrowDownDuotone"
+      }
+    },
+    {
       "name": "refrigerator",
       "label": "Refrigerator",
       "tags": [
@@ -49488,6 +50232,38 @@
       }
     },
     {
+      "name": "shuttlecock",
+      "label": "Shuttlecock",
+      "tags": [
+        "badminton",
+        "birdie",
+        "feather",
+        "racket",
+        "racquet",
+        "net",
+        "sports",
+        "equipment"
+      ],
+      "categories": [
+        "sports",
+        "gaming"
+      ],
+      "aliases": [],
+      "useCases": [
+        "Representing badminton matches and tournaments in sports apps",
+        "Categorizing badminton equipment in sports stores",
+        "Marking badminton courts on recreation maps"
+      ],
+      "variants": [
+        "filled",
+        "duotone"
+      ],
+      "components": {
+        "filled": "ShuttlecockFilled",
+        "duotone": "ShuttlecockDuotone"
+      }
+    },
+    {
       "name": "signpost",
       "label": "Signpost",
       "tags": [
@@ -53579,6 +54355,46 @@
       }
     },
     {
+      "name": "square-list",
+      "label": "Square List",
+      "tags": [
+        "text",
+        "typography",
+        "typesetting",
+        "formatting",
+        "writing",
+        "lines",
+        "paragraph",
+        "options",
+        "bullets",
+        "unordered",
+        "items",
+        "menu",
+        "navigation",
+        "view",
+        "toolbar",
+        "button"
+      ],
+      "categories": [
+        "text",
+        "layout"
+      ],
+      "aliases": [],
+      "useCases": [
+        "Switching from grid to list views in file managers",
+        "Representing action list buttons in user interface builders",
+        "Opening itemized navigation menus in dashboards"
+      ],
+      "variants": [
+        "filled",
+        "duotone"
+      ],
+      "components": {
+        "filled": "SquareListFilled",
+        "duotone": "SquareListDuotone"
+      }
+    },
+    {
       "name": "square-menu",
       "label": "Square Menu",
       "tags": [
@@ -57277,6 +58093,38 @@
       }
     },
     {
+      "name": "table-tennis",
+      "label": "Table Tennis",
+      "tags": [
+        "ping-pong",
+        "bat",
+        "paddle",
+        "racquet",
+        "racket",
+        "net",
+        "bounce",
+        "score"
+      ],
+      "categories": [
+        "sports",
+        "gaming"
+      ],
+      "aliases": [],
+      "useCases": [
+        "Representing table tennis matches and tournaments",
+        "Categorizing paddles and equipment in sports stores",
+        "Marking table tennis facilities on recreation maps"
+      ],
+      "variants": [
+        "filled",
+        "duotone"
+      ],
+      "components": {
+        "filled": "TableTennisFilled",
+        "duotone": "TableTennisDuotone"
+      }
+    },
+    {
       "name": "tablet",
       "label": "Tablet",
       "tags": [
@@ -57599,6 +58447,37 @@
       "components": {
         "filled": "TelescopeFilled",
         "duotone": "TelescopeDuotone"
+      }
+    },
+    {
+      "name": "tennis-ball",
+      "label": "Tennis Ball",
+      "tags": [
+        "court",
+        "racquet",
+        "racket",
+        "net",
+        "deuce",
+        "love",
+        "bounce"
+      ],
+      "categories": [
+        "sports",
+        "gaming"
+      ],
+      "aliases": [],
+      "useCases": [
+        "Representing tennis matches and tournaments in sports apps",
+        "Marking tennis courts on recreation maps",
+        "Categorizing tennis equipment in sports stores"
+      ],
+      "variants": [
+        "filled",
+        "duotone"
+      ],
+      "components": {
+        "filled": "TennisBallFilled",
+        "duotone": "TennisBallDuotone"
       }
     },
     {
@@ -61523,6 +62402,61 @@
       "components": {
         "filled": "UserRoundStarFilled",
         "duotone": "UserRoundStarDuotone"
+      }
+    },
+    {
+      "name": "user-round-stethoscope",
+      "label": "User Round Stethoscope",
+      "tags": [
+        "user",
+        "people",
+        "identity",
+        "individual",
+        "personal",
+        "person",
+        "account",
+        "contact",
+        "profile",
+        "member",
+        "client",
+        "participant",
+        "guest",
+        "customer",
+        "username",
+        "doctor",
+        "physician",
+        "clinician",
+        "practitioner",
+        "healthcare",
+        "medical",
+        "medicine",
+        "hospital",
+        "clinic",
+        "stethoscope",
+        "health",
+        "consultation",
+        "examination",
+        "diagnosis",
+        "care provider",
+        "medical staff"
+      ],
+      "categories": [
+        "account",
+        "medical"
+      ],
+      "aliases": [],
+      "useCases": [
+        "Identifying a doctor or clinician in a healthcare staff directory",
+        "Selecting a healthcare provider when booking an appointment",
+        "Representing a medical consultation or examination"
+      ],
+      "variants": [
+        "filled",
+        "duotone"
+      ],
+      "components": {
+        "filled": "UserRoundStethoscopeFilled",
+        "duotone": "UserRoundStethoscopeDuotone"
       }
     },
     {
