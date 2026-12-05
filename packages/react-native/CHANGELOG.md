@@ -1,5 +1,27 @@
 # lucide-extended-react-native
 
+## 0.15.0
+
+### Minor Changes
+
+- 08b658e: Add 22 filled and 19 duotone icons, from Lucide 1.84.0 to 1.87.0:
+
+  - Lucide 1.84.0: `baseball`, `basketball`, `beach-ball`, `bowling`, `football`, `football-helmet`, `golf-ball`, `ice-skate`, `shuttlecock`, `table-tennis`, `tennis-ball`
+  - Lucide 1.85.0: `circle-list`, `display-port`, `square-list`, and filled only: `app-window-mac-x`, `app-window-x`
+  - Lucide 1.87.0: `bug-stop`, `hands-folded`, `house-plus-center`, `rectangle-vertical-arrow-down`, `user-round-stethoscope`, and filled only: `bug-x`
+
+- 162ccb9: Follow Lucide 1.87.0. Three icons take the names Lucide gave them, and two duplicates are merged, as Lucide merged them. The old names still work as deprecated aliases:
+
+  - `Bike…` → `PersonCyclingFilled` / `PersonCyclingDuotone` (renamed in Lucide 1.85.0)
+  - `Navigation2…` → `NavigationVerticalFilled` / `NavigationVerticalDuotone` (Lucide 1.87.0)
+  - `Navigation2OffFilled` → `NavigationVerticalOffFilled` (Lucide 1.87.0)
+  - `SquareSplitHorizontalFilled` → `SquareAxisVerticalFilled`, the same shape (merged in Lucide 1.87.0)
+  - `SquareSplitVerticalFilled` → `SquareAxisHorizontalFilled`, the same shape (merged in Lucide 1.87.0)
+
+  The old names now render the new class names, for example `applifted-icon-person-cycling-filled` instead of `applifted-icon-bike-filled`. In `lucide-extended-static`, the old `icons/*.svg` files are still there, but `sprite.svg` has no aliases, so `#bike-filled` is now `#person-cycling-filled`, and so on.
+
+  `icons.json` takes its tags, categories and use cases from Lucide 1.87.0.
+
 ## 0.14.0
 
 ### Minor Changes
