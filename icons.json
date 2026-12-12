@@ -1,5 +1,5 @@
 {
-  "lucideVersion": "1.87.0",
+  "lucideVersion": "1.91.0",
   "icons": [
     {
       "name": "ad",
@@ -10234,6 +10234,60 @@
       }
     },
     {
+      "name": "calendar-rss",
+      "label": "Calendar Rss",
+      "tags": [
+        "day",
+        "date",
+        "month",
+        "year",
+        "timestamp",
+        "event",
+        "birthday",
+        "birthdate",
+        "feed",
+        "subscribe",
+        "subscription",
+        "publish",
+        "publishing",
+        "schedule",
+        "events",
+        "ics",
+        "broadcast",
+        "syndication",
+        "updates",
+        "notifications",
+        "upcoming",
+        "agenda",
+        "public",
+        "live",
+        "follow",
+        "following",
+        "digest",
+        "channels"
+      ],
+      "categories": [
+        "time",
+        "social",
+        "communication"
+      ],
+      "aliases": [],
+      "useCases": [
+        "Subscribing to external event feeds or shared schedules",
+        "Publishing a public schedule or event feed",
+        "Sharing a live calendar subscription link",
+        "Syndicating upcoming events, classes, or release schedules"
+      ],
+      "variants": [
+        "filled",
+        "duotone"
+      ],
+      "components": {
+        "filled": "CalendarRssFilled",
+        "duotone": "CalendarRssDuotone"
+      }
+    },
+    {
       "name": "calendar-search",
       "label": "Calendar Search",
       "tags": [
@@ -10459,6 +10513,95 @@
       "components": {
         "filled": "CalendarsFilled",
         "duotone": "CalendarsDuotone"
+      }
+    },
+    {
+      "name": "camcorder",
+      "label": "Camcorder",
+      "tags": [
+        "camera",
+        "video",
+        "recording",
+        "capture",
+        "footage",
+        "film",
+        "movie",
+        "lens",
+        "equipment"
+      ],
+      "categories": [
+        "photography",
+        "devices",
+        "multimedia"
+      ],
+      "aliases": [],
+      "useCases": [
+        "Marking video recording controls in camera apps",
+        "Representing video capture devices in equipment lists"
+      ],
+      "variants": [
+        "filled",
+        "duotone"
+      ],
+      "components": {
+        "filled": "CamcorderFilled",
+        "duotone": "CamcorderDuotone"
+      }
+    },
+    {
+      "name": "camcorder-off",
+      "label": "Camcorder Off",
+      "tags": [
+        "camera",
+        "video",
+        "recording",
+        "capture",
+        "footage",
+        "film",
+        "movie",
+        "lens",
+        "equipment",
+        "off",
+        "disable",
+        "hide",
+        "restricted",
+        "turn off",
+        "block",
+        "/",
+        "cancel",
+        "cancelled",
+        "disabled",
+        "inactive",
+        "unavailable",
+        "deactivated",
+        "slash",
+        "blocked",
+        "ban",
+        "prohibited",
+        "forbidden",
+        "disallowed",
+        "hidden",
+        "invisible",
+        "strikethrough",
+        "crossed out",
+        "diagonal line"
+      ],
+      "categories": [
+        "photography",
+        "devices",
+        "multimedia"
+      ],
+      "aliases": [],
+      "useCases": [
+        "Indicating that video recording is turned off",
+        "Showing that a video capture device is unavailable",
+        "Marking areas where video recording is prohibited"
+      ],
+      "variants": [
+        "filled"
+      ],
+      "components": {
+        "filled": "CamcorderOffFilled"
       }
     },
     {
@@ -30922,6 +31065,47 @@
       }
     },
     {
+      "name": "house-crack-ground",
+      "label": "House Crack Ground",
+      "tags": [
+        "home",
+        "living",
+        "building",
+        "residence",
+        "architecture",
+        "homepage",
+        "earthquake",
+        "quake",
+        "seismic",
+        "tremor",
+        "disaster",
+        "hazard",
+        "damage",
+        "fracture",
+        "insurance"
+      ],
+      "categories": [
+        "buildings",
+        "nature"
+      ],
+      "aliases": [],
+      "useCases": [
+        "Representing earthquake alerts and seismic activity warnings",
+        "Marking earthquake hazards on emergency maps and legends",
+        "Indicating structural damage to a building in inspection reports",
+        "Representing property damage claims in insurance apps",
+        "Showing earthquake preparedness checklists and safety guides"
+      ],
+      "variants": [
+        "filled",
+        "duotone"
+      ],
+      "components": {
+        "filled": "HouseCrackGroundFilled",
+        "duotone": "HouseCrackGroundDuotone"
+      }
+    },
+    {
       "name": "house-heart",
       "label": "House Heart",
       "tags": [
@@ -31354,6 +31538,57 @@
       "components": {
         "filled": "ImageDownFilled",
         "duotone": "ImageDownDuotone"
+      }
+    },
+    {
+      "name": "image-exclamation-point",
+      "label": "Image Exclamation Point",
+      "tags": [
+        "picture",
+        "photo",
+        "alert",
+        "warning",
+        "danger",
+        "caution",
+        "notice",
+        "error",
+        "risk",
+        "concern",
+        "hazard",
+        "exclamation mark",
+        "exclamation point",
+        "!",
+        "critical",
+        "urgent",
+        "severity",
+        "punctuation",
+        "symbol",
+        "low resolution",
+        "corrupted",
+        "broken",
+        "invalid",
+        "sensitive"
+      ],
+      "categories": [
+        "photography",
+        "text",
+        "multimedia",
+        "files",
+        "notifications"
+      ],
+      "aliases": [],
+      "useCases": [
+        "Warning users about low-resolution or poor-quality photos",
+        "Indicating a corrupted, failed, or unsupported media upload",
+        "Flagging sensitive or moderated visual content in galleries"
+      ],
+      "variants": [
+        "filled",
+        "duotone"
+      ],
+      "components": {
+        "filled": "ImageExclamationPointFilled",
+        "duotone": "ImageExclamationPointDuotone"
       }
     },
     {
@@ -38913,13 +39148,33 @@
       "tags": [
         "climb",
         "hike",
-        "rock"
+        "rock",
+        "peak",
+        "summit",
+        "terrain",
+        "elevation",
+        "altitude",
+        "landscape",
+        "outdoors",
+        "wilderness",
+        "hiking",
+        "trekking",
+        "mountaineering",
+        "alpine",
+        "ridge",
+        "cliff"
       ],
       "categories": [
-        "nature"
+        "nature",
+        "travel",
+        "sports"
       ],
       "aliases": [],
-      "useCases": [],
+      "useCases": [
+        "Marking peaks and mountainous terrain on maps",
+        "Categorizing hiking and climbing routes in outdoor apps",
+        "Representing mountain destinations in travel guides"
+      ],
       "variants": [
         "filled",
         "duotone"
@@ -38933,15 +39188,43 @@
       "name": "mountain-snow",
       "label": "Mountain Snow",
       "tags": [
-        "alpine",
         "climb",
-        "snow"
+        "hike",
+        "rock",
+        "peak",
+        "summit",
+        "terrain",
+        "elevation",
+        "altitude",
+        "landscape",
+        "outdoors",
+        "wilderness",
+        "hiking",
+        "trekking",
+        "mountaineering",
+        "alpine",
+        "ridge",
+        "cliff",
+        "winter",
+        "ice",
+        "glacier",
+        "ski",
+        "skiing",
+        "snowboarding",
+        "resort",
+        "cold"
       ],
       "categories": [
-        "nature"
+        "nature",
+        "travel",
+        "sports"
       ],
       "aliases": [],
-      "useCases": [],
+      "useCases": [
+        "Identifying ski resorts and winter holiday destinations",
+        "Categorizing skiing and snowboarding activities in sports apps",
+        "Marking snow-covered peaks and alpine terrain on maps"
+      ],
       "variants": [
         "filled",
         "duotone"
@@ -63544,6 +63827,42 @@
       "components": {
         "filled": "VoicemailFilled",
         "duotone": "VoicemailDuotone"
+      }
+    },
+    {
+      "name": "volcano",
+      "label": "Volcano",
+      "tags": [
+        "eruption",
+        "lava",
+        "magma",
+        "ash",
+        "crater",
+        "mountain",
+        "geology",
+        "disaster",
+        "hazard",
+        "nature"
+      ],
+      "categories": [
+        "nature",
+        "weather",
+        "travel"
+      ],
+      "aliases": [],
+      "useCases": [
+        "Representing volcanic activity alerts and eruption warnings",
+        "Marking volcanoes or volcanic hazard zones on maps",
+        "Indicating volcanic smog or ash advisories in weather apps",
+        "Representing geology content or national park destinations"
+      ],
+      "variants": [
+        "filled",
+        "duotone"
+      ],
+      "components": {
+        "filled": "VolcanoFilled",
+        "duotone": "VolcanoDuotone"
       }
     },
     {

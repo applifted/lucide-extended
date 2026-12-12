@@ -27,8 +27,8 @@ Every package has the same icons and shares one version number. Each README cove
 
 ## Icons
 
-- **1,658** filled
-- **1,450** duotone
+- **1,664** filled
+- **1,455** duotone
 
 Not every Lucide icon has both styles yet, so the counts differ. An icon can have one style without the other.
 
