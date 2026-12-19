@@ -16,11 +16,14 @@
     "test": "vitest run && npm test --workspaces",
     "check:package": "npm run check:package --workspaces",
     "verify": "tsx scripts/verify.ts",
-    "version-packages": "changeset version && npm install --package-lock-only --ignore-scripts"
+    "changelog": "tsx scripts/changelog.ts",
+    "changelog:check": "tsx scripts/changelog.ts --check",
+    "version-packages": "changeset version && tsx scripts/changelog.ts && npm install --package-lock-only --ignore-scripts"
   },
   "devDependencies": {
     "@arethetypeswrong/cli": "^0.18.5",
     "@changesets/cli": "^3.0.3",
+    "@resvg/resvg-js": "^2.6.2",
     "@sveltejs/vite-plugin-svelte": "^7.3.1",
     "fast-glob": "^3.3.3",
     "jsdom": "^30.1.1",

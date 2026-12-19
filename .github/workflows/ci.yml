@@ -11,6 +11,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          # The changelog check compares the icons with the last version commit.
+          fetch-depth: 0
 
       - uses: actions/setup-node@v4
         with:
@@ -20,6 +23,8 @@ jobs:
       - run: npm ci
       # validate, generate twice (must match), build, test, package checks
       - run: npm run verify
+      # The pending changesets name every icon added, renamed, removed or redrawn since the last version
+      - run: npm run changelog:check
 
   # Not a workspace, so verify doesn't cover it. macOS is the only platform it targets.
   raycast:
