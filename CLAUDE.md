@@ -87,6 +87,7 @@ A mix of two kinds of path, and an icon may contain several pairs of them (see `
 svg/filled/*.svg          source of truth (committed)
 svg/duotone/*.svg         source of truth (committed)
 icons.json                Lucide metadata + source SVGs (committed; copied into each package)
+icon-changelog.json       per release: the filled and duotone icons added, renamed, removed, redrawn (committed; written by `version-packages`)
 scripts/constants.ts      TINT_OPACITY, and writeConstants() for emitters whose runtime needs it (src/constants.ts)
 scripts/lib.ts            SVGO config, classify(), parsing helpers, toSvgAttrs()
 scripts/modules.ts        writeIconModules(): the src/icons + alias re-exports + src/index.ts layout every emitter shares; iconSource()
@@ -94,9 +95,10 @@ scripts/icons.ts          loadIcons(): every icon parsed once, tint-first sorted
 scripts/validate.ts       fails the build on bad source SVGs
 scripts/catalogue.ts      writes icons.json; reads the pinned Lucide metadata (expanding its markers) for aliases and deprecations
 scripts/generate.ts       icons.json, then for each packages/* (or those named: `npm run generate -- react`): emit.ts + LICENSE/NOTICE/icons.json copies
+scripts/changelog.ts      writes icon-changelog.json from the SVGs at each release tag (redraws by rendered pixels, via resvg); `--check` tests the pending changesets against the icon changes
 scripts/verify.ts         `npm run verify`: validate, generate twice (must be identical), build, test, package checks
 scripts/qa.ts             visual QA sheet (uses packages/react) -> qa/index.html (git-ignored); `npm run qa`
-test/                     repo-level Vitest: the shared icon model (icons.test.ts), icons.json, the Raycast extension's search (raycast-search.test.ts), parity.test.ts (every icon renders the same SVG in every package; static is the reference) and parity.server.test.ts (the same for Solid's and Svelte's server render)
+test/                     repo-level Vitest: the shared icon model (icons.test.ts), icons.json, the icon changelog (changelog.test.ts), the Raycast extension's search (raycast-search.test.ts), parity.test.ts (every icon renders the same SVG in every package; static is the reference) and parity.server.test.ts (the same for Solid's and Svelte's server render)
 test/support/             shared test helpers: bundleFixture() and pathData() for each package's tree-shaking test
 packages/<framework>/
   scripts/emit.ts         turns loadIcons() output into this framework's src/icons + src/index.ts
@@ -130,6 +132,12 @@ Follow Lucide exactly. When Lucide renames an icon, rename the source SVG to the
 Lucide also deprecates icons without renaming them (`deprecated` + `deprecationReason` in the metadata, e.g. the currency badges and receipts since 1.64.0). `loadIcons()` carries Lucide's reason text, `writeIconModules()` puts it in a `@deprecated` JSDoc on the icon's declaration, as `lucide-react` does, and `icons.json` records it as `deprecated`. The icon still ships until Lucide removes it.
 
 Since 1.65.0 Lucide's metadata uses markers that its build expands: `$extends:<icon>` (in tags and categories: the parent's resolved values) and `$group:<name>` (in tags: `groups/<name>.json`). `catalogue.ts` expands them the same way (in place, first duplicate wins), so `icons.json` tags match `lucide-static`'s `tags.json`; it also expands `$extends:` in use cases, which Lucide doesn't.
+
+### Icon changelog
+
+`icon-changelog.json` is the framework-free record of icon changes per release, read by the homepage. It comes from git, not from the changesets: `scripts/changelog.ts` compares `svg/filled` and `svg/duotone` between release tags (`v*`, and `lucide-extended-react@*` for 0.4.1–0.11.0; 0.1.0 has no tag and is listed in `UNTAGGED`). Renames come from the new release's aliases, or a removed and an added file that render the same; a removed icon whose name became an alias of an existing icon is `mergedInto` it. A changed file is `redrawn` only if more than `REDRAW_PIXELS` pixels differ at 96 px, which keeps Figma re-exports out. Existing entries are never rewritten, except with `--rebuild`.
+
+It runs inside `version-packages`, so CI needs the full history (`fetch-depth: 0` in both workflows). `npm run changelog:check` (CI, on PRs) fails when the pending changesets miss an icon change since the last version commit, get an "Add N filled and M duotone" count wrong, or put an icon on the wrong side of "filled only:" in a `- Lucide x.y.z:` line. Keep writing changesets in that format.
 
 ## Constraints
 

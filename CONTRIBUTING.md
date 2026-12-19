@@ -17,6 +17,7 @@ npm run build      # validate → generate → build every package
 npm test           # run after build: the tree-shaking tests use dist/
 npm run check:package   # publint and are-the-types-wrong, in every package
 npm run verify     # all of the above, plus a check that generation is deterministic
+npm run changelog:check   # the pending changesets name every icon change since the last version
 ```
 
 `test/parity.test.ts` renders every icon in every package and checks they produce the same SVG, so a package can't drift from the others.
@@ -66,6 +67,14 @@ It loads icons from `lucide-extended-static@latest` on jsDelivr, so an icon rele
 ## Releasing
 
 Releases use [Changesets](https://github.com/changesets/changesets). Add a changeset with `npx changeset` in any pull request that changes a published package. All packages share one version, so a release bumps every package together. Publishing runs from GitHub Actions with npm Trusted Publishing and provenance, and every release waits for a maintainer's approval.
+
+### Icon changelog
+
+[`icon-changelog.json`](./icon-changelog.json) lists, for every release, the filled and duotone icons it added, renamed, removed (or merged into another icon) and redrew. It never names a framework: every package ships the same icons. `scripts/changelog.ts` writes it from the SVGs at each release's git tag, not from the changesets, so it can't disagree with what shipped. An icon counts as redrawn only if it looks different when rendered, so a re-export from Figma that only rounds the path data (0.13.1) isn't listed. A release that changed no SVG is marked `framework-only`.
+
+You don't run it by hand: `npm run version-packages`, which the release workflow runs, adds the new version's entry, so it arrives in the "chore: version packages" PR for review. `npm run changelog -- --rebuild` recomputes every release (it needs the tags: `git fetch --tags`).
+
+CI runs `npm run changelog:check` on every pull request. It compares the icons with the last version and fails if the pending changesets leave out an icon that was added, renamed, removed or redrawn, if an "Add 15 filled and 11 duotone icons" count is off, or if a `- Lucide x.y.z: …, and filled only: …` line puts an icon under the wrong variant. Name icons in backticks, by their kebab name (`` `heart` ``) or component name (`` `HeartFilled` ``, `` `Heart…` ``).
 
 ### For maintainers
 
