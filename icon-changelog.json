@@ -1,6 +1,52 @@
 {
   "releases": [
     {
+      "version": "0.17.0",
+      "date": "2026-12-19",
+      "lucideVersion": "1.94.0",
+      "kind": "icons",
+      "filled": {
+        "added": [
+          "circle-dollar-sign-off",
+          "circle-small-off",
+          "circles-small",
+          "clock-x",
+          "duck",
+          "egg-crack",
+          "folder-box",
+          "hammer-ball-peen",
+          "leather",
+          "shield-arrow-right-enter",
+          "table-dictionary",
+          "trowel",
+          "user-question-mark",
+          "user-round-question-mark",
+          "wardrobe"
+        ],
+        "renamed": [],
+        "removed": [],
+        "redrawn": []
+      },
+      "duotone": {
+        "added": [
+          "circles-small",
+          "duck",
+          "egg-crack",
+          "folder-box",
+          "hammer-ball-peen",
+          "leather",
+          "table-dictionary",
+          "trowel",
+          "user-question-mark",
+          "user-round-question-mark",
+          "wardrobe"
+        ],
+        "renamed": [],
+        "removed": [],
+        "redrawn": []
+      }
+    },
+    {
       "version": "0.16.0",
       "date": "2026-12-12",
       "lucideVersion": "1.91.0",
