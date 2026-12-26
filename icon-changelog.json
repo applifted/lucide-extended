@@ -1,6 +1,48 @@
 {
   "releases": [
     {
+      "version": "0.19.0",
+      "date": "2026-12-26",
+      "lucideVersion": "1.96.0",
+      "kind": "icons",
+      "filled": {
+        "added": [
+          "badge-off",
+          "calendar-day-first",
+          "calendar-day-last",
+          "calendar-dot",
+          "car-plug",
+          "car-zap",
+          "laptop-minimal-off",
+          "laptop-minimal-x",
+          "leather-off",
+          "parallelogram",
+          "search-plus",
+          "tag-cog",
+          "user-clock"
+        ],
+        "renamed": [],
+        "removed": [],
+        "redrawn": []
+      },
+      "duotone": {
+        "added": [
+          "calendar-day-first",
+          "calendar-day-last",
+          "calendar-dot",
+          "car-plug",
+          "laptop-minimal-x",
+          "parallelogram",
+          "user-clock"
+        ],
+        "renamed": [],
+        "removed": [],
+        "redrawn": [
+          "mail-search"
+        ]
+      }
+    },
+    {
       "version": "0.18.0",
       "date": "2026-12-20",
       "lucideVersion": "1.94.0",
