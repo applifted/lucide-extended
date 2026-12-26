@@ -1,5 +1,5 @@
 {
-  "lucideVersion": "1.94.0",
+  "lucideVersion": "1.96.0",
   "icons": [
     {
       "name": "ad",
@@ -2903,6 +2903,71 @@
       "components": {
         "filled": "BadgeMinusFilled",
         "duotone": "BadgeMinusDuotone"
+      }
+    },
+    {
+      "name": "badge-off",
+      "label": "Badge Off",
+      "tags": [
+        "seal",
+        "emblem",
+        "rosette",
+        "insignia",
+        "sticker",
+        "stamp",
+        "label",
+        "award",
+        "achievement",
+        "certification",
+        "official",
+        "status",
+        "starburst",
+        "scalloped",
+        "shape",
+        "off",
+        "disable",
+        "hide",
+        "restricted",
+        "turn off",
+        "block",
+        "/",
+        "cancel",
+        "cancelled",
+        "disabled",
+        "inactive",
+        "unavailable",
+        "deactivated",
+        "slash",
+        "blocked",
+        "ban",
+        "prohibited",
+        "forbidden",
+        "disallowed",
+        "hidden",
+        "invisible",
+        "strikethrough",
+        "crossed out",
+        "diagonal line",
+        "unverified",
+        "revoked",
+        "removed"
+      ],
+      "categories": [
+        "account",
+        "social",
+        "shapes"
+      ],
+      "aliases": [],
+      "useCases": [
+        "Indicating a removed or revoked badge on a user profile",
+        "Showing an unverified account status",
+        "Marking a badge or achievement as unavailable to earn"
+      ],
+      "variants": [
+        "filled"
+      ],
+      "components": {
+        "filled": "BadgeOffFilled"
       }
     },
     {
@@ -9900,6 +9965,94 @@
       }
     },
     {
+      "name": "calendar-day-first",
+      "label": "Calendar Day First",
+      "tags": [
+        "day",
+        "date",
+        "month",
+        "year",
+        "timestamp",
+        "event",
+        "birthday",
+        "birthdate",
+        "start",
+        "beginning",
+        "week",
+        "weekday",
+        "monday",
+        "sunday",
+        "schedule",
+        "range",
+        "period"
+      ],
+      "categories": [
+        "time"
+      ],
+      "aliases": [],
+      "useCases": [
+        "Setting the first day of the week in calendar settings",
+        "Indicating the start of a month or billing period",
+        "Jumping to the beginning of a date range in date pickers",
+        "Highlighting today's date in calendar views",
+        "Marking a day with a scheduled event on a calendar"
+      ],
+      "variants": [
+        "filled",
+        "duotone"
+      ],
+      "components": {
+        "filled": "CalendarDayFirstFilled",
+        "duotone": "CalendarDayFirstDuotone"
+      }
+    },
+    {
+      "name": "calendar-day-last",
+      "label": "Calendar Day Last",
+      "tags": [
+        "day",
+        "date",
+        "month",
+        "year",
+        "timestamp",
+        "event",
+        "birthday",
+        "birthdate",
+        "end",
+        "final",
+        "week",
+        "weekday",
+        "saturday",
+        "sunday",
+        "deadline",
+        "schedule",
+        "range",
+        "period",
+        "last day",
+        "month end",
+        "billing cycle"
+      ],
+      "categories": [
+        "time"
+      ],
+      "aliases": [],
+      "useCases": [
+        "Setting the last day of the week in calendar settings",
+        "Indicating the end of a month or billing period",
+        "Jumping to the end of a date range in date pickers",
+        "Highlighting today's date in calendar views",
+        "Marking a day with a scheduled event on a calendar"
+      ],
+      "variants": [
+        "filled",
+        "duotone"
+      ],
+      "components": {
+        "filled": "CalendarDayLastFilled",
+        "duotone": "CalendarDayLastDuotone"
+      }
+    },
+    {
       "name": "calendar-days",
       "label": "Calendar Days",
       "tags": [
@@ -9926,6 +10079,60 @@
       "components": {
         "filled": "CalendarDaysFilled",
         "duotone": "CalendarDaysDuotone"
+      }
+    },
+    {
+      "name": "calendar-dot",
+      "label": "Calendar Dot",
+      "tags": [
+        "day",
+        "date",
+        "month",
+        "year",
+        "timestamp",
+        "event",
+        "birthday",
+        "birthdate",
+        "notification",
+        "indicator",
+        "badge",
+        "pill",
+        "bullet",
+        "spot",
+        "marker",
+        "new",
+        "status",
+        "online",
+        "active",
+        "unread",
+        "current",
+        "reminder",
+        "upcoming",
+        "appointment",
+        "invitation",
+        "schedule",
+        "agenda"
+      ],
+      "categories": [
+        "time",
+        "notifications"
+      ],
+      "aliases": [],
+      "useCases": [
+        "Indicating new or unseen events in calendar apps",
+        "Showing a pending meeting invitation awaiting a response",
+        "Signaling an upcoming appointment reminder in navigation bars",
+        "Marking a schedule that has changed since last viewed",
+        "Highlighting today's date in calendar views",
+        "Marking a day with a scheduled event on a calendar"
+      ],
+      "variants": [
+        "filled",
+        "duotone"
+      ],
+      "components": {
+        "filled": "CalendarDotFilled",
+        "duotone": "CalendarDotDuotone"
       }
     },
     {
@@ -11138,6 +11345,46 @@
       }
     },
     {
+      "name": "car-plug",
+      "label": "Car Plug",
+      "tags": [
+        "vehicle",
+        "drive",
+        "trip",
+        "journey",
+        "electric",
+        "ev",
+        "hybrid",
+        "charging",
+        "charge",
+        "charger",
+        "cable",
+        "connector",
+        "power",
+        "electricity",
+        "energy"
+      ],
+      "categories": [
+        "transportation"
+      ],
+      "aliases": [],
+      "useCases": [
+        "Indicating an electric car is plugged into a charger",
+        "Showing the charging cable connection status in EV companion apps",
+        "Representing plug-in electric and hybrid vehicles in vehicle listings",
+        "Marking home or destination charging for electric cars",
+        "Tracking EV charging energy use in energy dashboards"
+      ],
+      "variants": [
+        "filled",
+        "duotone"
+      ],
+      "components": {
+        "filled": "CarPlugFilled",
+        "duotone": "CarPlugDuotone"
+      }
+    },
+    {
       "name": "car-taxi-front",
       "label": "Car Taxi Front",
       "tags": [
@@ -11159,6 +11406,43 @@
       "components": {
         "filled": "CarTaxiFrontFilled",
         "duotone": "CarTaxiFrontDuotone"
+      }
+    },
+    {
+      "name": "car-zap",
+      "label": "Car Zap",
+      "tags": [
+        "vehicle",
+        "drive",
+        "trip",
+        "journey",
+        "electric",
+        "ev",
+        "hybrid",
+        "charging",
+        "charge",
+        "battery",
+        "power",
+        "electricity",
+        "energy",
+        "sustainability"
+      ],
+      "categories": [
+        "transportation"
+      ],
+      "aliases": [],
+      "useCases": [
+        "Representing electric vehicles in mobility and fleet apps",
+        "Comparing electric and fuel car emissions in carbon footprint reports",
+        "Indicating an electric car is currently charging",
+        "Filtering electric or hybrid cars in vehicle listings",
+        "Marking parking spots with charging for electric cars on maps"
+      ],
+      "variants": [
+        "filled"
+      ],
+      "components": {
+        "filled": "CarZapFilled"
       }
     },
     {
@@ -33132,6 +33416,121 @@
       }
     },
     {
+      "name": "laptop-minimal-off",
+      "label": "Laptop Minimal Off",
+      "tags": [
+        "computer",
+        "screen",
+        "remote",
+        "off",
+        "disable",
+        "hide",
+        "restricted",
+        "turn off",
+        "block",
+        "/",
+        "cancel",
+        "cancelled",
+        "disabled",
+        "inactive",
+        "unavailable",
+        "deactivated",
+        "slash",
+        "blocked",
+        "ban",
+        "prohibited",
+        "forbidden",
+        "disallowed",
+        "hidden",
+        "invisible",
+        "strikethrough",
+        "crossed out",
+        "diagonal line",
+        "share",
+        "offline",
+        "disconnected",
+        "stop sharing",
+        "sign out",
+        "revoke"
+      ],
+      "categories": [
+        "devices",
+        "connectivity"
+      ],
+      "aliases": [],
+      "useCases": [
+        "Stopping screen sharing in a video call or remote meeting",
+        "Indicating a laptop is offline or disconnected in a device management list",
+        "Ending a remote desktop or remote support session",
+        "Marking a feature as unavailable on desktop or laptop devices",
+        "Signing out or revoking a laptop from a list of trusted devices in account settings"
+      ],
+      "variants": [
+        "filled"
+      ],
+      "components": {
+        "filled": "LaptopMinimalOffFilled"
+      }
+    },
+    {
+      "name": "laptop-minimal-x",
+      "label": "Laptop Minimal X",
+      "tags": [
+        "computer",
+        "screen",
+        "remote",
+        "x",
+        "remove",
+        "delete",
+        "cancel",
+        "clear",
+        "close",
+        "discard",
+        "dismiss",
+        "erase",
+        "abort",
+        "reject",
+        "canceled",
+        "cancelled",
+        "cancellation",
+        "cross",
+        "times",
+        "ex",
+        "×",
+        "deny",
+        "decline",
+        "refuse",
+        "disabled",
+        "failed",
+        "unavailable",
+        "error",
+        "stop",
+        "disconnected",
+        "unsupported",
+        "end session",
+        "crash"
+      ],
+      "categories": [
+        "devices"
+      ],
+      "aliases": [],
+      "useCases": [
+        "Ending a remote desktop or screen sharing session",
+        "Removing a laptop from a list of registered or trusted devices in account settings",
+        "Indicating a device failed to connect or sync in a device management dashboard",
+        "Showing that an app or feature is not supported on desktop devices",
+        "Reporting a failed installation or system error on a computer"
+      ],
+      "variants": [
+        "filled",
+        "duotone"
+      ],
+      "components": {
+        "filled": "LaptopMinimalXFilled",
+        "duotone": "LaptopMinimalXDuotone"
+      }
+    },
+    {
       "name": "lasso",
       "label": "Lasso",
       "tags": [
@@ -34017,6 +34416,76 @@
       "components": {
         "filled": "LeatherFilled",
         "duotone": "LeatherDuotone"
+      }
+    },
+    {
+      "name": "leather-off",
+      "label": "Leather Off",
+      "tags": [
+        "animal hide",
+        "rawhide",
+        "suede",
+        "tanning",
+        "tannery",
+        "material",
+        "fabric",
+        "upholstery",
+        "crafting",
+        "offcut",
+        "repair",
+        "restoration",
+        "conditioning",
+        "armor",
+        "armour",
+        "off",
+        "disable",
+        "hide",
+        "restricted",
+        "turn off",
+        "block",
+        "/",
+        "cancel",
+        "cancelled",
+        "disabled",
+        "inactive",
+        "unavailable",
+        "deactivated",
+        "slash",
+        "blocked",
+        "ban",
+        "prohibited",
+        "forbidden",
+        "disallowed",
+        "hidden",
+        "invisible",
+        "strikethrough",
+        "crossed out",
+        "diagonal line",
+        "animal-free",
+        "cruelty-free",
+        "vegan",
+        "vegan leather",
+        "faux leather",
+        "synthetic leather",
+        "imitation leather"
+      ],
+      "categories": [
+        "shopping",
+        "design",
+        "gaming"
+      ],
+      "aliases": [],
+      "useCases": [
+        "Indicating a product is free of leather or animal hide materials",
+        "Filtering out leather products in shopping catalogs",
+        "Indicating leather is unavailable as an upholstery option in design tools",
+        "Marking vegan or leather-free material choices in product customization"
+      ],
+      "variants": [
+        "filled"
+      ],
+      "components": {
+        "filled": "LeatherOffFilled"
       }
     },
     {
@@ -42663,6 +43132,44 @@
       }
     },
     {
+      "name": "parallelogram",
+      "label": "Parallelogram",
+      "tags": [
+        "shape",
+        "quadrilateral",
+        "math",
+        "skew",
+        "shear",
+        "slant",
+        "oblique",
+        "transform",
+        "geometry",
+        "flowchart",
+        "diagram",
+        "input",
+        "output"
+      ],
+      "categories": [
+        "math",
+        "shapes"
+      ],
+      "aliases": [],
+      "useCases": [
+        "Skewing or shearing a selected layer in a design or image editor",
+        "Inserting a parallelogram from the shape picker of a drawing or whiteboard tool",
+        "Adding an input/output step to a flowchart in a diagramming app",
+        "Illustrating quadrilaterals in a geometry lesson or math learning app"
+      ],
+      "variants": [
+        "filled",
+        "duotone"
+      ],
+      "components": {
+        "filled": "ParallelogramFilled",
+        "duotone": "ParallelogramDuotone"
+      }
+    },
+    {
       "name": "parasol",
       "label": "Parasol",
       "tags": [
@@ -44626,7 +45133,16 @@
       "name": "pointer",
       "label": "Pointer",
       "tags": [
-        "mouse"
+        "mouse",
+        "hand",
+        "finger",
+        "point",
+        "pointing",
+        "index finger",
+        "tap",
+        "touch",
+        "click",
+        "select"
       ],
       "categories": [
         "cursors"
@@ -44647,6 +45163,15 @@
       "label": "Pointer Off",
       "tags": [
         "mouse",
+        "hand",
+        "finger",
+        "point",
+        "pointing",
+        "index finger",
+        "tap",
+        "touch",
+        "click",
+        "select",
         "off",
         "disable",
         "hide",
@@ -48154,6 +48679,64 @@
       "components": {
         "filled": "SearchExclamationPointFilled",
         "duotone": "SearchExclamationPointDuotone"
+      }
+    },
+    {
+      "name": "search-plus",
+      "label": "Search Plus",
+      "tags": [
+        "search",
+        "magnifier",
+        "scan",
+        "scanning",
+        "browsing",
+        "finding",
+        "find",
+        "lookup",
+        "query",
+        "locate",
+        "explore",
+        "discover",
+        "browse",
+        "inspect",
+        "examine",
+        "investigate",
+        "magnifying glass",
+        "lens",
+        "zoom",
+        "inspection",
+        "visual search",
+        "loupe",
+        "enlarge",
+        "plus",
+        "add",
+        "new",
+        "create",
+        "+",
+        "increase",
+        "increment",
+        "extra",
+        "insert",
+        "addition",
+        "added",
+        "quick add",
+        "duplicate",
+        "upsert"
+      ],
+      "categories": [
+        "text"
+      ],
+      "aliases": [],
+      "useCases": [
+        "Opening a field that finds existing items and adds a new one when none match",
+        "Searching before creating to avoid duplicate entries",
+        "Providing a combined find-or-add control in task, contact, or bookmark managers"
+      ],
+      "variants": [
+        "filled"
+      ],
+      "components": {
+        "filled": "SearchPlusFilled"
       }
     },
     {
@@ -59090,6 +59673,55 @@
       }
     },
     {
+      "name": "tag-cog",
+      "label": "Tag Cog",
+      "tags": [
+        "label",
+        "badge",
+        "ticket",
+        "mark",
+        "sell",
+        "selling",
+        "promotion",
+        "promo",
+        "cog",
+        "cogwheel",
+        "gear",
+        "pinion",
+        "sprocket",
+        "settings",
+        "configuration",
+        "preferences",
+        "options",
+        "customization",
+        "controls",
+        "control panel",
+        "edit",
+        "tools",
+        "pricing",
+        "taxonomy",
+        "automation"
+      ],
+      "categories": [
+        "account",
+        "shopping"
+      ],
+      "aliases": [],
+      "useCases": [
+        "Configuring and editing tags on items or content",
+        "Opening tag or label settings in content management systems",
+        "Managing the list of available tags in an admin panel",
+        "Setting up automatic labeling rules for tickets or emails",
+        "Configuring pricing or promotion rules in e-commerce dashboards"
+      ],
+      "variants": [
+        "filled"
+      ],
+      "components": {
+        "filled": "TagCogFilled"
+      }
+    },
+    {
       "name": "tag-plus",
       "label": "Tag Plus",
       "tags": [
@@ -62095,6 +62727,76 @@
       "components": {
         "filled": "UserCheckFilled",
         "duotone": "UserCheckDuotone"
+      }
+    },
+    {
+      "name": "user-clock",
+      "label": "User Clock",
+      "tags": [
+        "user",
+        "people",
+        "identity",
+        "individual",
+        "personal",
+        "person",
+        "account",
+        "contact",
+        "profile",
+        "member",
+        "client",
+        "participant",
+        "guest",
+        "customer",
+        "username",
+        "clock",
+        "time",
+        "hour",
+        "minute",
+        "second",
+        "timestamp",
+        "timer",
+        "duration",
+        "interval",
+        "frequency",
+        "schedule",
+        "deadline",
+        "pending",
+        "delayed",
+        "watch",
+        "history",
+        "log",
+        "recent",
+        "activity",
+        "session",
+        "avatar",
+        "badge",
+        "reminder",
+        "audit"
+      ],
+      "categories": [
+        "account",
+        "time",
+        "people"
+      ],
+      "aliases": [],
+      "useCases": [
+        "Showing a user's activity history in admin dashboards",
+        "Indicating recently active or last seen members",
+        "Displaying login or session history on a profile",
+        "Representing time tracking assigned to a person",
+        "Marking a scheduled or pending action on an account",
+        "Showing a user's upcoming appointments in booking apps",
+        "Setting a reminder linked to a contact",
+        "Representing a person's availability or office hours",
+        "Displaying user audit timestamps in compliance logs"
+      ],
+      "variants": [
+        "filled",
+        "duotone"
+      ],
+      "components": {
+        "filled": "UserClockFilled",
+        "duotone": "UserClockDuotone"
       }
     },
     {
